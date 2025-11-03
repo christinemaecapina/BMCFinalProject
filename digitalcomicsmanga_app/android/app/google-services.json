@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "94318203085",
+    "project_id": "digitalcomicsmanga",
+    "storage_bucket": "digitalcomicsmanga.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94318203085:android:57b2eddec0b4e7e6f35984",
+        "android_client_info": {
+          "package_name": "com.example.digitalcomicsmanga_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN8GBWTDdxUKM7m4w3fe4K7fFAMAE7p3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
